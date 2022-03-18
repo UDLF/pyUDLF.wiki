@@ -58,11 +58,22 @@ pyUDLF, through the path provided by the config_path variable ( run_calls ), wil
 
 ----------------------
 ## set_method_name
+
+**Description:**
+
 Sets a new value for the "method name" parameter.
+
+**Prototype:**
 
 * set_method_name(value: **string**):
 
+**Parameters:**
+
 value: new value for the method name.
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_output_file_format
