@@ -72,6 +72,7 @@ Sets a new value for the "method name" parameter.
 value: new value for the method name.
 
 **Return value:**
+
 valor de retorno
 
 **Example:**
