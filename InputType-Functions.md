@@ -1,6 +1,7 @@
 ## inputType
 
 pyUDLF input class. Responsible for handling the parameters and their values.
+grupo set n tem todos os parametros, apenas os mais usados. por isso o param para generico!
 
 ----------------------
 * [init_parameters](#init_parameters) 
@@ -81,278 +82,883 @@ EXEMPLO
 
 ----------------------
 ## set_output_file_format
+
+**Description:**
+
 Sets a new value for the "output file format" parameter.
+
+**Prototype:**
 
 * set_output_file_format(value: **string**):
 
+**Parameters:**
+
 value: new value for the output file format.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_output_matrix_type
+
+**Description:**
+
 Sets a new value for the "output matrix type" parameter.
+
+**Prototype:**
 
 * set_output_matrix_type(value: **string**):
 
+**Parameters:**
+
 value: new value for the output matrix type.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_output_rk_format
+
+**Description:**
+
 Sets a new value for the "output rk format" parameter.
+
+**Prototype:**
 
 * set_output_rk_format(value: **string**):
 
+**Parameters:**
+
 value: new value for the PARAMETER.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_output_file_path
+
+**Description:**
+
 Sets a new value for the "output file path" parameter.
+
+**Prototype:**
 
 * set_output_file_path(value: **string**):
 
+**Parameters:**
+
 value: new value for the PARAMETER.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_input_matrix_type
+
+**Description:**
+
 Sets a new value for the "input matrix tyoe" parameter.
+
+**Prototype:**
 
 * set_input_matrix_type(value: **string**):
 
+**Parameters:**
+
 value: new value for the PARAMETER.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_matrix_to_rk_sorting
+
+**Description:**
+
 Sets a new value for the "matrix to rk sorting" parameter.
+
+**Prototype:**
 
 * set_matrix_to_rk_sorting(value: **string**):
 
+**Parameters:**
+
 value: new value for the PARAMETER.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_input_images_path
+
+**Description:**
+
 Sets a new value for the "input images path" parameter.
+
+**Prototype:**
 
 * set_input_images_path(value: **string**):
 
-value: new value for the PARAMETER.
+**Parameters:**
+
+value: new value for the PARAMETER..
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_input_rk_format
+
+**Description:**
+
 Sets a new value for the "input rk format" parameter.
+
+**Prototype:**
 
 * set_rk_format(value: **string**):
 
+**Parameters:**
+
 value: new value for the PARAMETER.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_input_files
-**PENSAR COMO ESCREVER< TEM VARIAS FORMAS DE SETAR O PARAMETRO)
+
+**Description:**
+
+**PENSAR COMO ESCREVER< TEM VARIAS FORMAS DE SETAR O PARAMETRO)**
 Sets a new value for the "input files" parameter.
+
+**Prototype:**
 
 * set_input_files(value: **string**):
 
+**Parameters:**
+
 value: new value for the PARAMETER.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_ranked_lists_size
+
+**Description:**
+
 Sets a new value for the all ranked lists sizes parameters.
+
+**Prototype:**
 
 * set_ranked_lists_size(value: **string**):
 
+**Parameters:**
+
 value: new value for **all** ranked list sizes.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_dataset_size
+
+**Description:**
+
 Sets a new value for the "dataset size" parameter.
+
+**Prototype:**
 
 * set_dataset_size(value: **string**):
 
+**Parameters:**
+
 value: new value for the PARAMETER.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_lists_file
+
+**Description:**
+
 Sets a new value for the "list file" parameter.
 This parameter must contain the path to the list file.
 
+**Prototype:**
+
 * set_lists_file(value: **string**):
+
+**Parameters:**
 
 value: new value for the lists file.
 
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## set_classes_file
+
+**Description:**
+
 Sets a new value for the "classes file" parameter.
 This parameter must contain the path to the classes file.
 
+**Prototype:**
+
 * set_classes_file(value: **string**):
+
+**Parameters:**
 
 value: new value for the PARAMETER.
 
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## set_output_log_file
+
+**Description:**
+
 Sets a new value for the "output log file" parameter.
+
+**Prototype:**
 
 * set_output_log_file(value: **string**):
 
+**Parameters:**
+
 value: new value for the output log.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## set_param
+
+**Description:**
+
 Sets a new value for the desired parameter.
 
+**Prototype:**
+
 * set_param(param: **string**, value: **string**):
+
+**Parameters:**
 
 param: Parameter that will receive the new value.
 
 value: New value for the parameter.
 
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_param
+
+**Description:**
+
 Returns the value of the desired parameter.
+
+**Prototype:**
 
 * get_param(param: **string**):
 
+**Parameters:**
+
 param: Parameter that will have its value returned.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## get_method_name
+
+**Description:**
+
 Returns a variable of type **string** with the value of the "method name" parameter.
+
+**Prototype:**
 
 * get_method_name()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_classes_file
+
+**Description:**
+
 Returns a variable of type **string** with the value of the "classes file" parameter.
+
+**Prototype:**
 
 * get_classes_file()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_lists_file
+
+**Description:**
+
 Returns a variable of type **string** with the value of the "lists file" parameter.
+
+**Prototype:**
 
 * get_lists_file()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_dataset_size
+
+**Description:**
+
 Returns a variable of type **string** with the value of the "dataset size" parameter.
+
+**Prototype:**
 
 * get_dataset_size()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_output_log_file
-Returns a variable of type **string** with the value of the "output log file" parameter.
+
+**Description:**
+
+Returns a variable of type **string** with the value of the "output log file" parameter..
+
+**Prototype:**
 
 * get_output_log_file()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_output_file_format
+
+**Description:**
+
 Returns a variable of type **string** with the value of the "otput file format" parameter.
+
+**Prototype:**
 
 * get_output_file_format()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_output_matrix_type
+
+**Description:**
+
 Returns a variable of type **string** with the value of the "output matrix type" parameter.
+
+**Prototype:**
 
 * get_output_matrix_type()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_output_rk_format
+
+**Description:**
+
 Returns a variable of type **string** with the value of the "rk format" parameter.
+
+**Prototype:**
 
 * get_output_rk_format()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_output_file_path
+
+**Description:**
+
 Returns a variable of type **string** with the value of the "output file path" parameter.
+
+**Prototype:**
 
 * get_output_file_path()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_input_matrix_type
+
+**Description:**
+
 Returns a variable of type **string** with the value of the "input matrix type" parameter.
+
+**Prototype:**
 
 * get_input_matrix_type()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_input_rk_format
+
+**Description:**
+
 Returns a variable of type **string** with the value of the "input rk format" parameter.
+
+**Prototype:**
 
 * get_input_rk_format()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_matrix_to_rk_sorting
+
+**Description:**
+
 Returns a variable of type **string** with the value of the "matrix to rk sorting" parameter.
+
+**Prototype:**
 
 * get_matrix_to_rk_sorting()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## get_input_images_path
+
+**Description:**
+
 Returns a variable of type **string** with the value of the "input images path" parameter.
+
+**Prototype:**
 
 * get_input_images_path()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## get_input_files
+
+**Description:**
+
 **PENSAR COMO ESCREVER**
+
+**Prototype:**
+
+* :????????????
+
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## add_new_parameter
+
+**Description:**
+
 Adds a new parameter to the configuration file. Normally used by pyUDLF itself to add parameters for FUSION execution, and the ranked lists used are in a variable and not saved on the computer. But you can use it if you want to add a new parameter.
 
+**Prototype:**
+
 * add_new_parameter(param: **string**, value: **string**)
+
+**Parameters:**
 
 param: New parameter name.
 
 value: Nem parameter value.
 
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## add_input_files
+
+**Description:**
+
 Used when you want to add ranked lists for FUSION runs, or when you want to transform a UDL run to FUSION by adding new ranked lists.
+
+**Prototype:**
 
 * add_input_files(value: *CONFERIR*):
 
-value -> 
+**Parameters:**
+
+value -> ???????????
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## write_config
+
+**Description:**
+
 This function writes a new config to the specified path. The path must contain the name of the new config.
+
+**Prototype:**
 
 * write_config(path= **string**)
 
+**Parameters:**
+
 path -> Path of the new config with the name. Ex: "user/desktop/new_config.ini"
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## list_parameters_names
+
+**Description:**
+
 Displays only the names of all the config parameters.
+
+**Prototype:**
 
 * list_parameters_names()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## list_param_full
+
+**Description:**
+
 Displays all parameters with their values and information.
+
+**Prototype:**
 
 * list_param_full()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## list_param
+
+**Description:**
+
 Displays all parameters with their values but without the information.
+
+**Prototype:**
 
 * list_param()
 
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
+
 ----------------------
 ## list_param_info
+
+**Description:**
+
 Displays the **desired parameter** with its value and information
+
+**Prototype:**
 
 * list_param_info(param: **string**)
 
+**Parameters:**
+
 param -> Desired parameter for displaying your data.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## list_method_info
+
+**Description:**
+
 In udlf methods are used to recalculate how equal the images are. These methods, e.g. CPRR, RLSIM,..., have unique values for each of them. This function displays all data for a single desired method.
+
+**Prototype:**
 
 * list_method_info(method: **string**):
 
+**Parameters:**
+
 method: Desired method to have your data displayed on the screen. Such as "CPRR", "RLSIM",...
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
