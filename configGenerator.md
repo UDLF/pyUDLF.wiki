@@ -1,5 +1,7 @@
 ## configGenerator
 
+VISAO GERAL
+
 ----------------------
 * [initParameters](#initParameters)
 * [write_input_files](#write_input_files)
