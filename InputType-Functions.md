@@ -1,5 +1,7 @@
 ## inputType
 
+pyUDLF input class. Responsible for handling the parameters and their values.
+
 ----------------------
 * [init_parameters](#init_parameters) 
 * [init_data](#init_data)
