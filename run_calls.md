@@ -30,31 +30,95 @@ String variable that holds the path of the config. Used internally throughout py
 
 ----------------------
 ## setBinaryPath
+
+**Description:**
+
 Sets a new value for the bin_path variable.
+
+**Prototype:**
 
 * setBinaryPath(path: **string**)
 
-path -> new value for the binary path. 
+**Parameters:**
+
+path -> new value for the binary path.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## setConfigPath
+
+**Description:**
+
 Sets a new value for the config_path variable.
+
+**Prototype:**
 
 * setConfigPath(path: **string**)
 
+**Parameters:**
+
 path -> new value for the configuration file path.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## getBinaryPath
-Returns a string variable with the value of bin_path, which is the path to the binary. 
+
+**Description:**
+
+Returns a string variable with the value of bin_path, which is the path to the binary.
+
+**Prototype:**
 
 * getBinaryPath()
+
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## getConfigPath
-Returns a string variable with the value of config_path, which is the path to the configuration file. 
 
-* getBinaryPath()
+**Description:**
+
+Returns a string variable with the value of config_path, which is the path to the configuration file.
+
+**Prototype:**
+
+* getConfigPath()
+
+**Parameters:**
+
+This function has no parameter.
+
+**Return value:**
+
+valor de retorno
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## download_url
@@ -82,27 +146,52 @@ Check execution. Displaying runtime errors.
 
 ----------------------
 ## runWithConfig
-Run udlf with an existing config. A configuration file is required. 
 
- * runWithConfig(config_file: **string**, get_output: **boolean**)
+**Description:**
+
+Run udlf with an existing config. A configuration file is required.
+
+**Prototype:**
+
+* runWithConfig(config_file: **string**, get_output: **boolean**)
+
+**Parameters:**
 
 config_file: config path to be used when running udlf.
 
 get_output: If **true** it executes and returns the values of the execution, if **false** it just executes.
 
+**Return value:**
+
 Returns an object of an output class.
+
+**Example:**
+
+EXEMPLO
 
 ----------------------
 ## run
+
+**Description:**
+
 executes udlf with an object from the inputType class, created by the user.
 
- * run(input_type: **string**, get_output: **bool**)
+**Prototype:**
+
+* run(input_type: **string**, get_output: **bool**)
+
+**Parameters:**
 
 input_type: object of an inputType class.
 
 get_output: If **true** it executes and returns the values of the execution, if **false** it just executes.
 
+**Return value:**
+
 Returns an object of an output class.
 
+**Example:**
+
+EXEMPLO
 
 ----------------------
