@@ -111,7 +111,7 @@ Input data class, aimed at config configuration, such as setting and retrieving 
 * [outputType](https://github.com/UDLF/pyUDLF/wiki/outputType-functions): 
 Output data class, aimed at getting results, as well as getting the log and ranked list or output matrix.
 
-* [configGenerator](https://bitbucket.org/bisteka/pyudlf/wiki/configGenerator):
+* [configGenerator](https://github.com/UDLF/pyUDLF/wiki/configGenerator):
 Group of functions aimed at config configuration, used by the inputType class.
 **User does not use.**
 
