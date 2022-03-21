@@ -2,7 +2,7 @@
 
 pyUDLF input class. Responsible for handling the parameters and their values.
 For a UDLF run, it is necessary to change parameters to suit the type of run and this class is responsible for that, to handle the input parameters and their values. For example, at the very least to run the UDLF it is necessary to say which method will be used, as well as the list file and class file, the class inputType does this, as will be demonstrated below.
-pyUDLF is designed to be used with any version of UDLF, it is self-updating, however, when this document was written we had UDLF version 1.58 available, so the parameter values may be out of date, in this document.
+pyUDLF is designed to be used with any version of UDLF, it is self-updating, however, when this document was written we had UDLF version 1.58 available, so the parameter values may be out of date, in this document. If you have new parameters, no problem, even if they are not exemplified, they will work if they are valid in the UDLF.
 Below the function groups 'set' and 'get' contain the most used parameters, but there are more parameters in UDLF, so there are functions for changing generic parameters that require the parameter name and value.
 
 ----------------------
@@ -64,7 +64,9 @@ pyUDLF, through the path provided by the config_path variable ( run_calls ), wil
 
 **Description:**
 
-Sets a new value for the "method name" parameter.
+Sets a new value for the "method name" parameter. It can be:
+"NONE", "CPRR", "RLRECOM", "RLSIM", "CONTEXTRR", "RECKNNGRAPH", "RKGRAPH", "CORGRAPH", "LHRR", "BFSTREE", "RDPAC". 
+If you have new parameters, no problem, even if they are not exemplified above, they will work if they are valid in the UDLF.
 
 **Prototype:**
 
@@ -72,7 +74,7 @@ Sets a new value for the "method name" parameter.
 
 **Parameters:**
 
-value: new value for the method name.
+value: new value for the method name. String values only.
 
 **Return value:**
 
@@ -87,7 +89,8 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "output file format" parameter.
+Sets a new value for the "output file format" parameter. It can be:
+"RK", "MATRIX".
 
 **Prototype:**
 
@@ -95,7 +98,7 @@ Sets a new value for the "output file format" parameter.
 
 **Parameters:**
 
-value: new value for the output file format.
+value: new value for the output file format. String values only.
 
 **Return value:**
 
@@ -110,7 +113,8 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "output matrix type" parameter.
+Sets a new value for the "output matrix type" parameter. It can be:
+"DIST", "SIM".
 
 **Prototype:**
 
@@ -118,7 +122,7 @@ Sets a new value for the "output matrix type" parameter.
 
 **Parameters:**
 
-value: new value for the output matrix type.
+value: new value for the output matrix type. String values only.
 
 **Return value:**
 
@@ -133,7 +137,8 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "output rk format" parameter.
+Sets a new value for the "output rk format" parameter. It can be:
+"NUM", "STR", "HTML", "ALL".
 
 **Prototype:**
 
@@ -141,7 +146,7 @@ Sets a new value for the "output rk format" parameter.
 
 **Parameters:**
 
-value: new value for the PARAMETER.
+value: new value for the PARAMETER. String values only.
 
 **Return value:**
 
@@ -156,7 +161,9 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "output file path" parameter.
+Sets a new value for the "output file path" parameter. (do not add the extension -> .txt, .html, and others).
+Path where the output file will be saved, put the name of the file next to the path. Example:
+"/home/user/Desktop/UDLF/UDLF/bin/outputName"
 
 **Prototype:**
 
@@ -164,7 +171,7 @@ Sets a new value for the "output file path" parameter.
 
 **Parameters:**
 
-value: new value for the PARAMETER.
+value: new value for the PARAMETER. String values only.
 
 **Return value:**
 
@@ -179,7 +186,8 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "input matrix tyoe" parameter.
+Sets a new value for the "input matrix tyoe" parameter. It can be:
+"DIST", "SIM".
 
 **Prototype:**
 
@@ -187,7 +195,7 @@ Sets a new value for the "input matrix tyoe" parameter.
 
 **Parameters:**
 
-value: new value for the PARAMETER.
+value: new value for the input matrix type. String values only.
 
 **Return value:**
 
@@ -202,7 +210,8 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "matrix to rk sorting" parameter.
+Sets a new value for the "matrix to rk sorting" parameter. It can be:
+"HEAP", "INSERTION".
 
 **Prototype:**
 
@@ -210,7 +219,7 @@ Sets a new value for the "matrix to rk sorting" parameter.
 
 **Parameters:**
 
-value: new value for the PARAMETER.
+value: new value for the sorting. String values only.
 
 **Return value:**
 
