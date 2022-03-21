@@ -65,6 +65,7 @@ pyUDLF, through the path provided by the config_path variable ( run_calls ), wil
 **Description:**
 
 Sets a new value for the "method name" parameter. It can be:
+
 "NONE", "CPRR", "RLRECOM", "RLSIM", "CONTEXTRR", "RECKNNGRAPH", "RKGRAPH", "CORGRAPH", "LHRR", "BFSTREE", "RDPAC". 
 If you have new parameters, no problem, even if they are not exemplified above, they will work if they are valid in the UDLF.
 
@@ -186,7 +187,7 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "input matrix tyoe" parameter. It can be:
+Sets a new value for the "input matrix type" parameter. It can be:
 "DIST", "SIM".
 
 **Prototype:**
@@ -234,7 +235,8 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "input images path" parameter.
+Sets a new value for the "input images path" parameter.  Path of the directory with the dataset images (this string ends with "/"). It is used to build the html ranked lists for output.
+Example: "images/"
 
 **Prototype:**
 
@@ -242,7 +244,7 @@ Sets a new value for the "input images path" parameter.
 
 **Parameters:**
 
-value: new value for the PARAMETER..
+value: new value for the PARAMETER. String value only.
 
 **Return value:**
 
@@ -257,7 +259,9 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "input rk format" parameter.
+Sets a new value for the "input rk format" parameter. It can be:
+
+"NUM", "STR".
 
 **Prototype:**
 
@@ -265,7 +269,7 @@ Sets a new value for the "input rk format" parameter.
 
 **Parameters:**
 
-value: new value for the PARAMETER.
+value: new value for the PARAMETER. String values only.
 
 **Return value:**
 
@@ -327,15 +331,15 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "dataset size" parameter.
+Sets a new value for the "dataset size" parameter, which is number of images in the dataset. It can be TUint.
 
 **Prototype:**
 
-* set_dataset_size(value: **string**):
+* set_dataset_size(value: **int**):
 
 **Parameters:**
 
-value: new value for the PARAMETER.
+value: new value for the PARAMETER. Int values only.
 
 **Return value:**
 
@@ -350,8 +354,9 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "list file" parameter.
+Sets a new value for the path of the lists file
 This parameter must contain the path to the list file.
+Example: "/home/user/Desktop/UDLF/UDLF/Soccer/lists.txt"
 
 **Prototype:**
 
@@ -359,7 +364,7 @@ This parameter must contain the path to the list file.
 
 **Parameters:**
 
-value: new value for the lists file.
+value: new value for the lists file. String values only.
 
 **Return value:**
 
@@ -374,8 +379,9 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "classes file" parameter.
+Sets a new value for the path of the classes file
 This parameter must contain the path to the classes file.
+Example: "/home/user/Desktop/UDLF/UDLF/Soccer/classes.txt"
 
 **Prototype:**
 
@@ -383,7 +389,7 @@ This parameter must contain the path to the classes file.
 
 **Parameters:**
 
-value: new value for the PARAMETER.
+value: new value for the PARAMETER. String values only.
 
 **Return value:**
 
@@ -398,7 +404,8 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the "output log file" parameter.
+Sets a new value for the "output log file" parameter. Path of the output file(s) (do not add the extension -> .txt, .html, and others)
+Example: "/home/user/Desktop/UDLF/UDLF/bin/output"
 
 **Prototype:**
 
@@ -406,7 +413,7 @@ Sets a new value for the "output log file" parameter.
 
 **Parameters:**
 
-value: new value for the output log.
+value: new value for the output log. String values only.
 
 **Return value:**
 
@@ -421,7 +428,7 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the desired parameter.
+Sets a new value for the desired parameter. Because UDLF has several parameters, this function sets the value for any parameter, just tell it what the parameter is and its new value.
 
 **Prototype:**
 
@@ -429,14 +436,13 @@ Sets a new value for the desired parameter.
 
 **Parameters:**
 
-param: Parameter that will receive the new value.
+param: Parameter that will receive the new value. String values only.
 
-value: New value for the parameter.
+value: New value for the parameter. Depends on the parameter, can be string or integer.
 
 **Return value:**
 
 There is no return.
-
 
 **Example:**
 
