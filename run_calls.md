@@ -33,7 +33,7 @@ String variable that holds the path of the config. Used internally throughout py
 
 **Description:**
 
-Sets a new value for the bin_path variable.
+Sets a new value for the bin_path variable. Accepts only string values.
 
 **Prototype:**
 
@@ -45,7 +45,7 @@ path -> new value for the binary path.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -56,7 +56,7 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the config_path variable.
+Sets a new value for the config_path variable. Accepts only string values.
 
 **Prototype:**
 
@@ -68,7 +68,7 @@ path -> new value for the configuration file path.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -91,7 +91,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+String value with the bin_path.
 
 **Example:**
 
@@ -114,7 +114,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+String value with the config_path.
 
 **Example:**
 
