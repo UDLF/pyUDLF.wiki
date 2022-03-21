@@ -1,7 +1,6 @@
 ## inputType
 
 pyUDLF input class. Responsible for handling the parameters and their values.
-
 For a UDLF run, it is necessary to change parameters to suit the type of run and this class is responsible for that, to handle the input parameters and their values. For example, at the very least to run the UDLF it is necessary to say which method will be used, as well as the list file and class file, the class inputType does this, as will be demonstrated below.
 
 ----------------------
