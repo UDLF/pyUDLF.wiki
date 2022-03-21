@@ -2,6 +2,7 @@
 
 pyUDLF input class. Responsible for handling the parameters and their values.
 For a UDLF run, it is necessary to change parameters to suit the type of run and this class is responsible for that, to handle the input parameters and their values. For example, at the very least to run the UDLF it is necessary to say which method will be used, as well as the list file and class file, the class inputType does this, as will be demonstrated below.
+pyUDLF is designed to be used with any version of UDLF, it is self-updating, however, when this document was written we had UDLF version 1.58 available, so the parameter values may be out of date, in this document.
 Below the function groups 'set' and 'get' contain the most used parameters, but there are more parameters in UDLF, so there are functions for changing generic parameters that require the parameter name and value.
 
 ----------------------
@@ -75,7 +76,7 @@ value: new value for the method name.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -98,7 +99,7 @@ value: new value for the output file format.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -121,7 +122,7 @@ value: new value for the output matrix type.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -144,7 +145,7 @@ value: new value for the PARAMETER.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -167,7 +168,7 @@ value: new value for the PARAMETER.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -190,7 +191,7 @@ value: new value for the PARAMETER.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -213,7 +214,7 @@ value: new value for the PARAMETER.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -236,7 +237,7 @@ value: new value for the PARAMETER..
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -259,7 +260,7 @@ value: new value for the PARAMETER.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -283,7 +284,7 @@ value: new value for the PARAMETER.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -306,7 +307,7 @@ value: new value for **all** ranked list sizes.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -329,7 +330,7 @@ value: new value for the PARAMETER.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -353,7 +354,7 @@ value: new value for the lists file.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -377,7 +378,7 @@ value: new value for the PARAMETER.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -400,7 +401,7 @@ value: new value for the output log.
 
 **Return value:**
 
-valor de retorno
+There is no return.
 
 **Example:**
 
@@ -425,7 +426,8 @@ value: New value for the parameter.
 
 **Return value:**
 
-valor de retorno
+There is no return.
+
 
 **Example:**
 
