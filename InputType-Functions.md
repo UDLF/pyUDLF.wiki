@@ -65,8 +65,8 @@ pyUDLF, through the path provided by the config_path variable ( run_calls ), wil
 **Description:**
 
 Sets a new value for the "method name" parameter. It can be:
-
 "NONE", "CPRR", "RLRECOM", "RLSIM", "CONTEXTRR", "RECKNNGRAPH", "RKGRAPH", "CORGRAPH", "LHRR", "BFSTREE", "RDPAC". 
+
 If you have new parameters, no problem, even if they are not exemplified above, they will work if they are valid in the UDLF.
 
 **Prototype:**
