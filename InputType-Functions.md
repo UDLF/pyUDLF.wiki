@@ -453,7 +453,7 @@ EXEMPLO
 
 **Description:**
 
-Returns the value of the desired parameter.
+Since UDLF has several parameters and pyUDLF doesn't have "get" functions for all of them, this function returns the value of some desired parameter.
 
 **Prototype:**
 
@@ -461,11 +461,11 @@ Returns the value of the desired parameter.
 
 **Parameters:**
 
-param: Parameter that will have its value returned.
+param: Parameter that will have its value returned. String values only.
 
 **Return value:**
 
-valor de retorno
+The return value can be "int" or "string" depending on the desired parameter.
 
 **Example:**
 
@@ -476,7 +476,8 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "method name" parameter.
+Returns a value of type "string" that contains the method that is being used to execute the UDLF. This value can be:
+"NONE", "CPRR", "RLRECOM", "RLSIM", "CONTEXTRR", "RECKNNGRAPH", "RKGRAPH", "CORGRAPH", "LHRR", "BFSTREE", "RDPAC".  If any different method is being used, no problem, pyUDLF understands, the methods exemplified above are the ones available when pyUDLF was developed.
 
 **Prototype:**
 
@@ -488,7 +489,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+Value of type "string" with the method used.
 
 **Example:**
 
@@ -499,7 +500,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "classes file" parameter.
+Returns a string value that contains the path to the class file, which would be the value of the "INPUT_FILE_CLASSES" parameter.
 
 **Prototype:**
 
@@ -511,7 +512,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+Value of type "string" with the file class path.
 
 **Example:**
 
@@ -522,7 +523,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "lists file" parameter.
+Returns a string value that contains the path to the list file, which would be the value of the "INPUT_FILE_LIST" parameter.
 
 **Prototype:**
 
@@ -534,7 +535,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+Value of type "string" with the list file path.
 
 **Example:**
 
@@ -545,7 +546,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "dataset size" parameter.
+Returns a value of type **integer** that contains the number of images in the dataset, which would be the value of the "SIZE_DATASET" parameter.
 
 **Prototype:**
 
@@ -557,7 +558,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+Integer with the number of images in the dataset.
 
 **Example:**
 
@@ -568,7 +569,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "output log file" parameter..
+Returns a value of type **string** that contains the path where the log file containing execution information (efficiency measures, execution time, ...) was or will be saved
 
 **Prototype:**
 
@@ -580,7 +581,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+String with the value of the "OUTPUT_LOG_FILE_PATH" parameter.
 
 **Example:**
 
@@ -591,7 +592,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "otput file format" parameter.
+Returns a string value that contains the type of the output file, which can be "**RK**" or "**MATRIX**". 
 
 **Prototype:**
 
@@ -603,7 +604,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+string with the output type, which would be the value of the "OUTPUT_FILE_FORMAT" parameter.
 
 **Example:**
 
@@ -614,7 +615,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "output matrix type" parameter.
+Returns a **string** value that contains the type of the output matrix, which can be "**DIST**" or "**SIM**". 
 
 **Prototype:**
 
@@ -626,7 +627,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+string with the outputmatrix  type, which would be the value of the "OUTPUT_MATRIX_TYPE" parameter.
 
 **Example:**
 
@@ -637,7 +638,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "rk format" parameter.
+Returns a **string** value that contains the format of the output rk, which can be "**NUM**", "**STR**", "**HTML**" or "**ALL**".
 
 **Prototype:**
 
@@ -649,7 +650,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+string with the output rk format , which would be the value of the "OUTPUT_RK_FORMAT" parameter.
 
 **Example:**
 
@@ -660,7 +661,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "output file path" parameter.
+Returns a value of type **string** that contains the path from where the output file was or will be saved.
 
 **Prototype:**
 
@@ -672,7 +673,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+string with the path of the output file(s) , which would be the value of the "OUTPUT_FILE_PATH" parameter.
 
 **Example:**
 
@@ -683,7 +684,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "input matrix type" parameter.
+Returns a **string** value that contains the type of the input matrix which can be either "**DIST**" or "**SIM**".
 
 **Prototype:**
 
@@ -695,7 +696,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+String with the type of input matrix , which would be the value of the "INPUT_MATRIX_TYPE" parameter.
 
 **Example:**
 
@@ -706,7 +707,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "input rk format" parameter.
+Returns a **string** value that contains the format of the input rk which can be either "**NUM**" or "**STR**".
 
 **Prototype:**
 
@@ -718,7 +719,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+String with the format of input rk, which would be the value of the "INPUT_RK_FORMAT" parameter.
 
 **Example:**
 
@@ -729,7 +730,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "matrix to rk sorting" parameter.
+Returns a **string** value that contains the Sort Method for the first sort (conversion of the array into sorted lists), which can be "**HEAP**" or "**INSERTION**".
 
 **Prototype:**
 
@@ -741,7 +742,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+String with the format of sorting method, which would be the value of the "MATRIX_TO_RK_SORTING" parameter.
 
 **Example:**
 
@@ -752,7 +753,8 @@ EXEMPLO
 
 **Description:**
 
-Returns a variable of type **string** with the value of the "input images path" parameter.
+Returns a **string** value that contains Path to the directory containing the images from the dataset. Example:
+"images/" (this string ends with "/"). It is used to build the html ranked lists for output.
 
 **Prototype:**
 
@@ -764,7 +766,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+String with the path of the directory, which would be the value of the "INPUT_IMAGES_PATH" parameter.
 
 **Example:**
 
@@ -812,7 +814,7 @@ value: Nem parameter value.
 
 **Return value:**
 
-valor de retorno
+This function has no return.
 
 **Example:**
 
@@ -881,7 +883,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+this function has no return
 
 **Example:**
 
@@ -904,7 +906,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+this function has no return
 
 **Example:**
 
@@ -927,7 +929,7 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+this function has no return
 
 **Example:**
 
@@ -950,7 +952,7 @@ param -> Desired parameter for displaying your data.
 
 **Return value:**
 
-valor de retorno
+this function has no return
 
 **Example:**
 
@@ -973,7 +975,7 @@ method: Desired method to have your data displayed on the screen. Such as "CPRR"
 
 **Return value:**
 
-valor de retorno
+this function has no return
 
 **Example:**
 
