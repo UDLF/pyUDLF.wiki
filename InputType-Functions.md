@@ -308,11 +308,11 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the all ranked lists sizes parameters.
+Sets a new value for the all ranked lists sizes parameters. All L-parameters of all methods.
 
 **Prototype:**
 
-* set_ranked_lists_size(value: **string**):
+* set_ranked_lists_size(value: **integer **):
 
 **Parameters:**
 
