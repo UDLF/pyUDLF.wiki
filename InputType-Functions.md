@@ -6,6 +6,8 @@ pyUDLF is designed to be used with any version of UDLF, it is self-updating, how
 Below the function groups 'set' and 'get' contain the most used parameters, but there are more parameters in UDLF, so there are functions for changing generic parameters that require the parameter name and value.
 
 ----------------------
+## Functions
+
 * [init_parameters](#init_parameters) 
 * [init_data](#init_data)
 * [set_method_name](#set_method_name)
