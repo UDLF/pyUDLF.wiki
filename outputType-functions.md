@@ -1,7 +1,18 @@
 ## outputType
-Output class
+
+Output class of pyUDLF. Responsible for handling the result of a UDLF run. This output can be
+- **log**, which contains values such as:
+
+**image of a result*
+
+- **matrix** or **ranked list**, their formats are in the [UDLF FORMATS] link (https://github.com/UDLF/UDLF/wiki/File-Formats)
+
+You can get both types of output, they are not mutually exclusive, you just have to request them through the functions mentioned below and if the result of the operation has been requested in the functions you find on the [run_calls] page (https://github.com/UDLF/pyUDLF/wiki/run_calls).
+
 
 ----------------------
+## Functions
+
 * [get_matrix](#get_matrix)
 * [get_rks](#get_rks)
 * [get_log](#get_log)
