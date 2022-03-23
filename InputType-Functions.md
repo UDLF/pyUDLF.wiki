@@ -23,15 +23,13 @@ Below the function groups 'set' and 'get' contain the most used parameters, but 
 * [set_ranked_lists_size](#set_ranked_lists_size)
 * [set_dataset_size](#set_dataset_size) 
 * [set_lists_file](#set_lists_file)
-* [set_classes_file](#set_classes_file) 
-* [set_output_log_file](#set_output_log_file) 
+* [set_classes_file](#set_classes_file)  
 * [set_param](#set_param)  
 * [get_param](#get_param)   
 * [get_method_name](#get_method_name) 
 * [get_classes_file](#get_classes_file) 
 * [get_lists_file](#get_lists_file) 
-* [get_dataset_size](#get_dataset_size) 
-* [get_output_log_file](#get_output_log_file) 
+* [get_dataset_size](#get_dataset_size)  
 * [get_output_file_format](#get_output_file_format) 
 * [get_output_matrix_type](#get_output_matrix_type) 
 * [get_output_rk_format](#get_output_rk_format) 
@@ -402,30 +400,6 @@ There is no return.
 EXEMPLO
 
 ----------------------
-## set_output_log_file
-
-**Description:**
-
-Sets a new value for the "output log file" parameter. Path of the output file(s) (do not add the extension -> .txt, .html, and others)
-Example: "/home/user/Desktop/UDLF/UDLF/bin/output"
-
-**Prototype:**
-
-* set_output_log_file(value: **string**):
-
-**Parameters:**
-
-value: new value for the output log. String values only.
-
-**Return value:**
-
-There is no return.
-
-**Example:**
-
-EXEMPLO
-
-----------------------
 ## set_param
 
 **Description:**
@@ -561,29 +535,6 @@ This function has no parameter.
 **Return value:**
 
 Integer with the number of images in the dataset.
-
-**Example:**
-
-EXEMPLO
-
-----------------------
-## get_output_log_file
-
-**Description:**
-
-Returns a value of type **string** that contains the path where the log file containing execution information (efficiency measures, execution time, ...) was or will be saved
-
-**Prototype:**
-
-* get_output_log_file()
-
-**Parameters:**
-
-This function has no parameter.
-
-**Return value:**
-
-String with the value of the "OUTPUT_LOG_FILE_PATH" parameter.
 
 **Example:**
 
