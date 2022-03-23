@@ -5,9 +5,9 @@ Output class of pyUDLF. Responsible for handling the result of a UDLF run. This 
 
 **image of a result*
 
-- **matrix** or **ranked list**, their formats are in the [UDLF FORMATS] link (https://github.com/UDLF/UDLF/wiki/File-Formats)
+- **matrix** or **ranked list**, their formats are in the [UDLF FORMATS](https://github.com/UDLF/UDLF/wiki/File-Formats) link.
 
-You can get both types of output, they are not mutually exclusive, you just have to request them through the functions mentioned below and if the result of the operation has been requested in the functions you find on the [run_calls] page (https://github.com/UDLF/pyUDLF/wiki/run_calls).
+You can get both types of output, they are not mutually exclusive, you just have to request them through the functions mentioned below and if the result of the operation has been requested in the functions you find on the [run_calls](https://github.com/UDLF/pyUDLF/wiki/run_calls) page.
 
 
 ----------------------
