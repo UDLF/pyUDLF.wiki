@@ -101,9 +101,13 @@ my_config_path = "/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini"
 
 udlf.runWithConfig(my_config_path, get_output = False)
 ```
-
+Note that in none of the above examples was the return requested. But if it was, an object of class [output](link) would be returned, more details are in part 4 below.
 
 **4) Results:**
+
+After the whole configuration and execution process, if return was requested, an object of the [outputType]() class will be returned. This class contains functions to display and/or return the log, return the matrix or the ranked list depending on the execution. Moreover, the log is a dictionary type variable that contains the execution information, for example the "MAP", the execution time, here follows an example of the "log":
+
+**IMAGEm**
 
 
 
