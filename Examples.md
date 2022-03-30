@@ -69,6 +69,8 @@ input_data.set_param("PARAM_NONE_L", 1400)  #(TUint): Size of the ranked list (m
 
 ```
 
+Note that, the paths have been defined for exemplification. But defining the paths of an existing config brings advantages like not having to change, every time you run it, the minimum necessary parameters (class file, list file, ranked list,...). Besides that, it is worth remembering that some parameters only accept string values while others accept integer values.
+
 
 **3) Execution:**
 
