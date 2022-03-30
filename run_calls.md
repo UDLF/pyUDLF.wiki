@@ -1,6 +1,6 @@
 ## run_calls
 
-Class focused on the UDLF execution calls. As a rule, for UDLF to work properly it is necessary to have a binary and a [configuration](#https://github.com/UDLF/UDLF/wiki/Configuration) file. But pyUDLF allows other ways of execution, such as an input class or with a configuration file. It also makes sure that all the necessary files exist. All through this class.
+Class focused on the UDLF execution calls. As a rule, for UDLF to work properly it is necessary to have a binary and a [configuration](https://github.com/UDLF/UDLF/wiki/Configuration) file. But pyUDLF allows other ways of execution, such as an input class or with a configuration file. It also makes sure that all the necessary files exist. All through this class.
 
 ----------------------
 ## Functions
