@@ -1,9 +1,9 @@
 ## How To (first/basic steps)
 PyUDLF enables new ways to manage UDLF. But the right sequence of operations would be:
-1) [Setting the file paths](#Setting the file paths).
-2) Setting the values for the parameters(#Setting the values for the parameters).
-3) Execution(#Execution).
-4) Results, if requested at execution(#Results).
+1) Setting the file paths.
+2) Setting the values for the parameters.
+3) Execution.
+4) Results, if requested at execution.
 
 But first you need to know how to execute them, just follow the step-by-step instructions below:
 
