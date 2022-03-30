@@ -5,7 +5,7 @@ PyUDLF enables new ways to manage UDLF. But the right sequence of operations wou
 3) Execution.
 4) Results, if requested at execution.
 
-But first you need to know how to execute them, just follow the step-by-step instructions below:
+But first you need to know how to execute them, just follow the step-by-step instructions below, note that the examples in each part complement each other, and at the end there is an example of a complete execution:
 
 **1) Setting the file paths:**
 
@@ -73,6 +73,23 @@ Note that, the paths have been defined for exemplification. But defining the pat
 
 
 **3) Execution:**
+
+After defining the paths and parameters, comes the execution part, where the functions for this can be found on the [run_calls] page (link). It can be done in two ways, and each one of them can be done requesting or not requesting the return, as follows:
+
+1) Without config: Through an object of class [inputType], using the function "run", of [run_calls](), using this object as a parameter and if the result is requested.
+
+```python
+from pyUDLF import run_calls as udlf
+from pyUDLF import inputType
+
+# sem retorno
+udlf.setBinaryPath("/home/usr/Desktop/UDLF/UDLF/bin/udlf")
+udlf.setConfigPath = ("/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini")
+
+input_data = inputType.InputType()
+
+udlf.run(input_data, get_output = False)
+```
 
 **4) Results:**
 
