@@ -9,7 +9,7 @@ But first you need to know how to execute them, just follow the step-by-step ins
 
 **1) Configuration of the paths:**
 
-udlf requires the binary file and the configuration file to run. So in pyUDLF we have the variables "bin_path" and "config_path", available in the [run_calls]() page, they store the complete paths to these mandatory files, however, if the user decides not to define these paths, they have as default value the system user path and on execution pyUDLF will check for them and if it doesn't find them, it will download them in this default path. So there are two ways to set these paths:
+udlf requires the binary file and the configuration file to run. So in pyUDLF we have the variables "bin_path" and "config_path", available in the [run_calls]() page, they store the complete paths to these mandatory files, however, if the user decides not to define these paths, they have as default value the system user path and on execution pyUDLF will check for them and if it doesn't find them, it will download them in this default path. If the path to the [configuration] file (link) is set, the values that will be in the parameters of the [inputType] class (link) will be those of this configuration file. So there are two ways to set these paths:
 
 first: do nothing
 ```python
