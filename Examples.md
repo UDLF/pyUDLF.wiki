@@ -42,8 +42,33 @@ print(config_path)
 # print(udlf.config_path)
 ```
 
-
 **2) Setting the values for the parameters:**
+
+To change parameter values, the class [inputType](https://github.com/UDLF/pyUDLF/wiki/InputType-Functions) has to be used. Remember, if the path to the config file was supplied, the parameter values of the input class object will be those of the file, otherwise they will have values from a default config. Once an object of this class is instantiated, the parameter modification is done through the functions "get" and "set", all available functions can be found in this [link](https://github.com/UDLF/pyUDLF/wiki/InputType-Functions).
+
+```python
+from pyUDLF import run_calls as udlf
+from pyUDLF import inputType
+
+udlf.setBinaryPath("/home/usr/Desktop/UDLF/UDLF/bin/udlf")
+udlf.setConfigPath = ("/home/usr/Desktop/UDLF/UDLF/bin/my_config.ini")
+
+files_path = "../Soccer/matrices/distance/acc.txt"
+classes_path = "/home/gustavo/Desktop/UDLF/UDLF/Soccer/classes.txt"
+
+input_data.set_method_name("CPRR")  
+input_data.set_input_files(files_path)   
+input_data.set_lists_file(".../Soccer/lists.txt")    
+input_data.set_classes_file(classes_path)   
+...
+
+#generic parameter
+#set_param("param_name", param_value) 
+input_data.set_param("UDL_TASK", "UDL")     #(UDL|FUSION): Selection of task to be executed
+input_data.set_param("PARAM_NONE_L", 1400)  #(TUint): Size of the ranked list (must be lesser than SIZE_DATASET)
+
+```
+
 
 **3) Execution:**
 
