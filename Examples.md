@@ -1,6 +1,11 @@
 ## How To (first/basic steps)
+PyUDLF enables new ways to manage UDLF. But the right sequence of operations would be:
+1) Setting the file paths.
+2) Setting the values for the parameters
+3) Execution.
+4) Results, if requested at execution.
 
-PyUDLF allows new ways to run UDLF. But first you must know how to run them, just follow the step-by-step instructions below:
+But first you need to know how to execute them, just follow the step-by-step instructions below:
 
 **1) Configuration of the paths:**
 
