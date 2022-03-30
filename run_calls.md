@@ -20,13 +20,14 @@ Class focused on the UDLF execution calls. As a rule, for UDLF to work properly 
 
 ----------------------
 ## bin_path
-String variable that holds the path of the binary. Used internally throughout pyUDLF. Defaults to the user path.
+
+Udlf needs a binary file and a configuration file to work properly. This string variable variable contains the path to the binary file. If the user does not set a value for it, the default path is the user path. Used internally throughout pyUDLF.
 
  **Internal use.**
 
 ----------------------
 ## config_path
-String variable that holds the path of the config. Used internally throughout pyUDLF. Defaults to the user path.
+Udlf needs a binary file and a configuration file to work properly. This string variable variable contains the path to the configuration file. If the user does not set a value for it, the default path is the user path. Used internally throughout pyUDLF.
 
  **Internal use.**
 
@@ -35,7 +36,7 @@ String variable that holds the path of the config. Used internally throughout py
 
 **Description:**
 
-Sets a new value for the bin_path variable. Accepts only string values.
+Sets a new value for the "bin_path" variable that holds the path to the binary, accepting only string values.
 
 **Prototype:**
 
@@ -58,7 +59,7 @@ EXEMPLO
 
 **Description:**
 
-Sets a new value for the config_path variable. Accepts only string values.
+Sets a new value for the "config_path" variable that holds the path to the [configuration](https://github.com/UDLF/UDLF/wiki/Configuration) file, accepting only string values.
 
 **Prototype:**
 
@@ -81,7 +82,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a string variable with the value of bin_path, which is the path to the binary.
+Returns the value that is stored in the variable "bin_path", this value is the path to the binary file, if this variable has not been defined, its default value is the system user path.
 
 **Prototype:**
 
@@ -104,7 +105,7 @@ EXEMPLO
 
 **Description:**
 
-Returns a string variable with the value of config_path, which is the path to the configuration file.
+Returns the value that is stored in the variable "config_path", this value is the path to the [configuration](https://github.com/UDLF/UDLF/wiki/Configuration) file, if this variable has not been defined, its default value is the system user path.
 
 **Prototype:**
 
@@ -151,7 +152,7 @@ Check execution. Displaying runtime errors.
 
 **Description:**
 
-Run udlf with an existing config. A configuration file is required.
+Executes the udlf binary with an existing [configuration](https://github.com/UDLF/UDLF/wiki/Configuration) file, so the file must exist and its complete path is one of the parameters of this function.
 
 **Prototype:**
 
@@ -176,21 +177,21 @@ EXEMPLO
 
 **Description:**
 
-executes udlf with an object from the inputType class, created by the user.
+pyUDLF allows you to run the udlf binary without the need for a [configuration](https://github.com/UDLF/UDLF/wiki/Configuration) file, through an object of class [inputType](https://github.com/UDLF/pyUDLF/wiki/InputType-Functions) passed as parameter. In essence, pyUDLF creates a configuration file with the data saved in the object of this class and runs the binary with this configuration file.
 
 **Prototype:**
 
-* run(input_type: **string**, get_output: **bool**)
+* run(input: **inputType**, get_output: **bool**)
 
 **Parameters:**
 
-input_type: object of an inputType class.
+input: object of an [inputType](https://github.com/UDLF/pyUDLF/wiki/InputType-Functions) class.
 
 get_output: If **true** it executes and returns the values of the execution, if **false** it just executes.
 
 **Return value:**
 
-Returns an object of an output class.
+Returns an object of an [output](https://github.com/UDLF/pyUDLF/wiki/outputType-functions) class.
 
 **Example:**
 
