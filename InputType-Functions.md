@@ -5,6 +5,11 @@ For a UDLF run, it is necessary to change parameters to suit the type of run and
 pyUDLF is designed to be used with any version of UDLF, it is self-updating, however, when this document was written we had UDLF version 1.58 available, so the parameter values may be out of date, in this document. If you have new parameters, no problem, even if they are not exemplified, they will work if they are valid in the UDLF.
 Below the function groups 'set' and 'get' contain the most used parameters, but there are more parameters in UDLF, so there are functions for changing generic parameters that require the parameter name and value.
 
+Input and output file diagram:
+
+![inputOutput(1)](https://user-images.githubusercontent.com/69856485/160906125-7599ae7c-8bee-4128-aa77-24ef5a3a7a5b.png)
+
+
 ----------------------
 ## Functions
 
