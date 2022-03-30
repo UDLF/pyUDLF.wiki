@@ -101,16 +101,7 @@ my_config_path = "/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini"
 
 udlf.runWithConfig(my_config_path, get_output = False)
 ```
-default path:
-```python
-from pyUDLF import run_calls as udlf
 
-#caminho do binario é o caminho padrao do usuario
-# sem retorno
-my_config_path = "/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini"
-
-udlf.runWithConfig(my_config_path, get_output = False)
-```
 
 **4) Results:**
 
