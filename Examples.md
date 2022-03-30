@@ -51,7 +51,7 @@ from pyUDLF import run_calls as udlf
 from pyUDLF import inputType
 
 udlf.setBinaryPath("/home/usr/Desktop/UDLF/UDLF/bin/udlf")
-udlf.setConfigPath = ("/home/usr/Desktop/UDLF/UDLF/bin/my_config.ini")
+udlf.setConfigPath("/home/usr/Desktop/UDLF/UDLF/bin/my_config.ini")
 
 files_path = "../Soccer/matrices/distance/acc.txt"
 classes_path = "/home/gustavo/Desktop/UDLF/UDLF/Soccer/classes.txt"
@@ -84,11 +84,32 @@ from pyUDLF import inputType
 
 # sem retorno
 udlf.setBinaryPath("/home/usr/Desktop/UDLF/UDLF/bin/udlf")
-udlf.setConfigPath = ("/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini")
+udlf.setConfigPath("/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini")
 
 input_data = inputType.InputType()
 
 udlf.run(input_data, get_output = False)
+```
+2) With config: Through the "runWithConfig" function of [run_calls] you can run it passing as parameter the path to some existing config and if the result is requested.
+
+```python
+from pyUDLF import run_calls as udlf
+
+# sem retorno
+udlf.setBinaryPath("/home/usr/Desktop/UDLF/UDLF/bin/udlf")
+my_config_path = "/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini"
+
+udlf.runWithConfig(my_config_path, get_output = False)
+```
+default path:
+```python
+from pyUDLF import run_calls as udlf
+
+#caminho do binario é o caminho padrao do usuario
+# sem retorno
+my_config_path = "/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini"
+
+udlf.runWithConfig(my_config_path, get_output = False)
 ```
 
 **4) Results:**
