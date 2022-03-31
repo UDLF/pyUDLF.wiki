@@ -80,7 +80,7 @@ Note that, the paths have been defined for exemplification. But defining the pat
 
 **3) Execution:**
 
-After defining the paths and parameters, comes the execution part, where the functions for this can be found on the [run_calls] page (link). It can be done in two ways, and each one of them can be done requesting or not requesting the return, as follows:
+After defining the paths and parameters, comes the execution part, where the functions for this can be found on the [run_calls](https://github.com/UDLF/pyUDLF/wiki/run_calls) page. It can be done in two ways, and each one of them can be done requesting or not requesting the return, as follows:
 
 1) Without config: Through an object of class [inputType](https://github.com/UDLF/pyUDLF/wiki/InputType-Functions), using the function "run", of [run_calls](https://github.com/UDLF/pyUDLF/wiki/run_calls), using this object as a parameter and if the result is requested.
 
