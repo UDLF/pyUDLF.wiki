@@ -125,6 +125,72 @@ Recall@40  = {'Before': '0.3500', 'After': '0.4354', 'Gain': '24.4133%'}
 MAP        = {'Before': '0.3725', 'After': '0.4718', 'Gain': '26.6584%'}
 ```
 
+To request this, simply pass the parameter "get_output" as true in the functions "run" or "runWithConfig", depending on the type of execution. Here is an example of a run without config with return:
+
+```python
+from pyUDLF import run_calls as udlf
+from pyUDLF import inputType
+
+udlf.setBinaryPath("/home/usr/Desktop/UDLF/UDLF/bin/udlf")
+udlf.setConfigPath = ("/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini")
+
+input_data = inputType.InputType()
+
+output = udlf.run(input_data, get_output = True)
+output.print_log()
+```
+
+After the return values are requested, an object of class [outputType](https://github.com/UDLF/pyUDLF/wiki/outputType-functions) is returned, which has functions to display and return the log and return the matrix or ranked list, depending on the type of execution, these functions are in this [link](https://github.com/UDLF/pyUDLF/wiki/outputType-functions).
+
+Finally a complete example of a run of the type without config, changing some parameters and requesting the return:
+
+
+```python
+from pyUDLF import run_calls as udlf
+from pyUDLF import inputType
+
+# 1) Defining the paths to the binary and configuration file
+udlf.setBinaryPath("/home/usr/Desktop/UDLF/UDLF/bin/udlf")
+udlf.setConfigPath = ("/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini")
+
+# 2) Set functions examples
+files_path = "../Soccer/matrices/distance/acc.txt"
+classes_path = "/home/gustavo/Desktop/UDLF/UDLF/Soccer/classes.txt"
+
+input_data = inputType.InputType()
+input_data.set_param("UDL_TASK", "UDL")     
+input_data.set_param("PARAM_NONE_L", 1400)  
+input_data.set_method_name("CPRR")
+input_data.set_param("PARAM_CPRR_L", 280) 
+input_data.set_method_name("CPRR")   
+input_data.set_input_files(files_path)   
+input_data.set_lists_file(".../Soccer/lists.txt")    
+input_data.set_classes_file(classes_path)   
+...
+
+# Get functions examples
+method = input_data.get_method_name()
+size = input_data.get_dataset_size()
+list_path = get_lists_file()
+...
+
+# 3) Execution example
+output = udlf.run(input_data, get_output = True)
+
+# 4) Return example
+output.print_log()
+return_values = get_log()
+map = return_values["MAP"]["After"] # or ["Before"] or ["Gain"]
+map2 = return_values["MAP"]
+time = resuturn_values["Time"]
+
+output.print_log()
+print(map)
+print(map2)
+print(time)
+
+```
+
 
 ----------------------
 ## More examples
