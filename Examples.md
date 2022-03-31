@@ -200,3 +200,6 @@ print(time)
 
 ----------------------
 ## More_examples
+
+In this part you can find more examples of the most different types, from the most complex to the most basic, such as other ways of running.
+Como fazer? outra pagina com um sumario pros links ou aqui mesmo??
