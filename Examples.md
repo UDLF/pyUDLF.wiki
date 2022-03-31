@@ -1,10 +1,10 @@
 On this page you will be shown a basic step by step how to do it, not being the only way to do it, just one of them, and finally more examples, as follows: 
 
-* [HowTo](#HowTo)
+* [How To](#How To)
 - [More examples](#More examples)
 
 ----------------------
-## HowTo
+## How To
 PyUDLF enables new ways to manage UDLF. But the right sequence of operations would be:
 1) Setting the file paths.
 2) Setting the values for the parameters.
