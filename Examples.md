@@ -105,7 +105,7 @@ Note that in none of the above examples was the return requested. But if it was,
 
 **4) Results:**
 
-After the whole configuration and execution process, if return was requested, an object of the [outputType]() class will be returned. This class contains functions to display and/or return the log, return the matrix or the ranked list depending on the execution. Moreover, the log is a dictionary type variable that contains the execution information, for example the "MAP", the execution time, here follows an example of the "log":
+After the whole configuration and execution process, if return was requested, an object of the [outputType]() class will be returned. This class contains functions to display and/or return the log, return the matrix or the ranked list depending on the execution. Moreover, the **log** is a **dictionary** type variable that contains the execution information, for example the "MAP", the execution time, here follows an example of the "log":
 
 ```python
 Time       =  0.0061 s
@@ -124,11 +124,6 @@ Recall@20  = {'Before': '0.2173', 'After': '0.2565', 'Gain': '18.0362%'}
 Recall@40  = {'Before': '0.3500', 'After': '0.4354', 'Gain': '24.4133%'}
 MAP        = {'Before': '0.3725', 'After': '0.4718', 'Gain': '26.6584%'}
 ```
-
-![teste](https://user-images.githubusercontent.com/69856485/161084141-5d3812c1-b403-4804-b8c8-7ac5efddf482.png)
-
-
-
 
 ----------------------
 ## More examples
