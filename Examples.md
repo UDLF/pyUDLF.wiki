@@ -107,7 +107,7 @@ Note that in none of the above examples was the return requested. But if it was,
 
 After the whole configuration and execution process, if return was requested, an object of the [outputType]() class will be returned. This class contains functions to display and/or return the log, return the matrix or the ranked list depending on the execution. Moreover, the log is a dictionary type variable that contains the execution information, for example the "MAP", the execution time, here follows an example of the "log":
 
-'''Python
+```python
 Time       =  0.0061 s
 P@4        = {'Before': '0.6518', 'After': '0.7000', 'Gain': '7.3973%'}
 P@5        = {'Before': '0.6136', 'After': '0.6671', 'Gain': '8.7311%'}
@@ -123,7 +123,7 @@ Recall@10  = {'Before': '0.1287', 'After': '0.1474', 'Gain': '14.5732%'}
 Recall@20  = {'Before': '0.2173', 'After': '0.2565', 'Gain': '18.0362%'}
 Recall@40  = {'Before': '0.3500', 'After': '0.4354', 'Gain': '24.4133%'}
 MAP        = {'Before': '0.3725', 'After': '0.4718', 'Gain': '26.6584%'}
-'''
+```
 
 ![teste](https://user-images.githubusercontent.com/69856485/161084141-5d3812c1-b403-4804-b8c8-7ac5efddf482.png)
 
