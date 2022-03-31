@@ -107,8 +107,9 @@ Note that in none of the above examples was the return requested. But if it was,
 
 After the whole configuration and execution process, if return was requested, an object of the [outputType]() class will be returned. This class contains functions to display and/or return the log, return the matrix or the ranked list depending on the execution. Moreover, the log is a dictionary type variable that contains the execution information, for example the "MAP", the execution time, here follows an example of the "log":
 
-**IMAGEm**
+**IMEm**
 
+![teste](https://user-images.githubusercontent.com/69856485/161084141-5d3812c1-b403-4804-b8c8-7ac5efddf482.png)
 
 
 
