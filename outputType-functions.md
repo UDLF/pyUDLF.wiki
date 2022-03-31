@@ -1,7 +1,7 @@
 ## outputType
 
 Output class of pyUDLF. Responsible for handling the result of a UDLF run. This output can be
-- **log**, which contains values such as:
+- **log**, which contains values such as (some possible, may have others):
 
 ```python
 Time       =  0.0061 s
