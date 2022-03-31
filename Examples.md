@@ -1,7 +1,7 @@
 On this page you will be shown a basic step by step how to do it, not being the only way to do it, just one of them, and finally more examples, as follows: 
 
 * [How To](#How)
-- [More examples](#More examples)
+- [More examples](#More)
 
 ----------------------
 ## How To
