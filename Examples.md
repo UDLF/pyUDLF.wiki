@@ -76,7 +76,7 @@ Note that, the paths have been defined for exemplification. But defining the pat
 
 After defining the paths and parameters, comes the execution part, where the functions for this can be found on the [run_calls] page (link). It can be done in two ways, and each one of them can be done requesting or not requesting the return, as follows:
 
-1) Without config: Through an object of class [inputType], using the function "run", of [run_calls](), using this object as a parameter and if the result is requested.
+1) Without config: Through an object of class [inputType](https://github.com/UDLF/pyUDLF/wiki/InputType-Functions), using the function "run", of [run_calls](https://github.com/UDLF/pyUDLF/wiki/run_calls), using this object as a parameter and if the result is requested.
 
 ```python
 from pyUDLF import run_calls as udlf
@@ -105,7 +105,7 @@ Note that in none of the above examples was the return requested. But if it was,
 
 **4) Results:**
 
-After the whole configuration and execution process, if return was requested, an object of the [outputType]() class will be returned. This class contains functions to display and/or return the log, return the matrix or the ranked list depending on the execution. Moreover, the **log** is a **dictionary** type variable that contains the execution information, for example the "MAP", the execution time, here follows an example of the "log":
+After the whole configuration and execution process, if return was requested, an object of the [outputType](https://github.com/UDLF/pyUDLF/wiki/outputType-functions) class will be returned. This class contains functions to display and/or return the log, return the matrix or the ranked list depending on the execution. Moreover, the **log** is a **dictionary** type variable that contains the execution information, for example the "MAP", the execution time, here follows an example of the "log":
 
 ```python
 Time       =  0.0061 s
@@ -124,6 +124,7 @@ Recall@20  = {'Before': '0.2173', 'After': '0.2565', 'Gain': '18.0362%'}
 Recall@40  = {'Before': '0.3500', 'After': '0.4354', 'Gain': '24.4133%'}
 MAP        = {'Before': '0.3725', 'After': '0.4718', 'Gain': '26.6584%'}
 ```
+
 
 ----------------------
 ## More examples
