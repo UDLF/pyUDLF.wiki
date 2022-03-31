@@ -1,6 +1,6 @@
 ## inputType
 
-pyUDLF input class. Responsible for handling the parameters and their values. In this [link](https://github.com/UDLF/UDLF/wiki/Configuration) you can find an example of a configuration file with them.
+pyUDLF input class. Responsible for handling the [parameters](https://github.com/lucasPV/UDLF/blob/master/bin/config.ini) and their [values](https://github.com/lucasPV/UDLF/blob/master/bin/config.ini). In this [link](https://github.com/UDLF/UDLF/wiki/Configuration) you can find an example of a configuration file with them.
 For a UDLF run, it is necessary to change parameters to suit the type of run and this class is responsible for that, to handle the input parameters and their values. For example, at the very least to run the UDLF it is necessary to say which method will be used, as well as the list file and class file, the class inputType does this, as will be demonstrated below.
 pyUDLF is designed to be used with any version of UDLF, it is self-updating, however, when this document was written we had UDLF version 1.58 available, so the parameter values may be out of date, in this document. If you have new parameters, no problem, even if they are not exemplified, they will work if they are valid in the UDLF.
 Below the function groups 'set' and 'get' contain the most used parameters, but there are more parameters in UDLF, so there are functions for changing generic parameters that require the parameter name and value.
