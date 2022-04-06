@@ -302,9 +302,9 @@ or
 
 **Parameters:**
 
-value **string**: New value for the parameter "**INPUT_FILE**", this value is the path to the **main file (matrix/ranked list)** for UDL tasks.
+* value **string**: New value for the parameter "**INPUT_FILE**", this value is the path to the **main file (matrix/ranked list)** for UDL tasks.
 
-value **list**: if list size is 1, it means that the value is the path to the main file (matrix/ranked list) for UDL tasks, it will be set in the parameter "INPUT_FILE". If the list size is greater than 1, it is a fusion task, and each index in the list corresponds to a value that contains the path to a specific main file, each of them will be set in the parameter "INPUT_FILES_FUSION_*" where * corresponds to each file.
+* value **list**: if list size is 1, it means that the value is the path to the main file (matrix/ranked list) for UDL tasks, it will be set in the parameter "INPUT_FILE". If the list size is greater than 1, it is a fusion task, and each index in the list corresponds to a value that contains the path to a specific main file, each of them will be set in the parameter "INPUT_FILES_FUSION_*" where * corresponds to each file.
 
 **Return value:**
 
@@ -741,11 +741,11 @@ EXEMPLO
 
 **Description:**
 
-**PENSAR COMO ESCREVER**
+This function returns the path to the main file (matrix/ranked list), if the task used was UDL, then it will return a string containing the path, which is the value of the "INPUT_FILE" parameter, if the task used was FUSION, then it will return a list with each element being a path to a different main file, and its size corresponds to the number of files, these values are from the "INPUT_FILES_FUSION_*" parameter.
 
 **Prototype:**
 
-* :????????????
+* get_input_files()
 
 **Parameters:**
 
@@ -753,7 +753,8 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+* **String**: Containing the path to the main file (matrix/ranked list) used by **UDL** tasks.
+* **List**: Each element contains a string containing the path to a different main file, used by **FUSION** tasks.
 
 **Example:**
 
@@ -789,19 +790,22 @@ EXEMPLO
 
 **Description:**
 
-Used when you want to add ranked lists for FUSION runs, or when you want to transform a UDL run to FUSION by adding new ranked lists.
+Used only when you want to add more parameters for FUSION runs. It does not change from UDL to FUSION, it works only for FUSION tasks. Can take string or a list of strings as parameter, these strings must contain the path to the desired ranked list.
 
 **Prototype:**
 
-* add_input_files(value: *CONFERIR*):
+* add_input_files(value: *string*)
+or
+* add_input_files(value: *list*)
 
 **Parameters:**
 
-value -> ???????????
+* value(**string**): Contains the path to the main file (ranked list) to be added to fusion tasks.
+* value(**list**): It contains a list of strings, each of which contains a path to a different main file (ranked list), to be added to FUSION tasks.
 
 **Return value:**
 
-valor de retorno
+It has no return.
 
 **Example:**
 
