@@ -289,16 +289,22 @@ EXEMPLO
 
 **Description:**
 
-**PENSAR COMO ESCREVER< TEM VARIAS FORMAS DE SETAR O PARAMETRO)**
-Sets a new value for the "input files" parameter.
+This function can receive two types of parameters:
+- String: the task will be set automatically to udl and it is assumed that the string passed is the path to the main file, parameter value "**INPUT_FILE**".
+- List: if it's a list of size 1 containing the string with the path to the main file, it works like the example above. If it is a list with size bigger than 1, it is understood that each index in the list corresponds to a path to the main file, with this, the Task parameter will be set to fusion, and the paths will be the values of the "**INPUT_FILES_FUSION_***" parameter, containing from 0 up to the amount of paths passed.
+
 
 **Prototype:**
 
 * set_input_files(value: **string**):
+or
+* set_input_files(value: **list**):
 
 **Parameters:**
 
-value: new value for the PARAMETER.
+value **string**: New value for the parameter "**INPUT_FILE**", this value is the path to the **main file (matrix/ranked list)** for UDL tasks.
+
+value **list**: if list size is 1, it means that the value is the path to the main file (matrix/ranked list) for UDL tasks, it will be set in the parameter "INPUT_FILE". If the list size is greater than 1, it is a fusion task, and each index in the list corresponds to a value that contains the path to a specific main file, each of them will be set in the parameter "INPUT_FILES_FUSION_*" where * corresponds to each file.
 
 **Return value:**
 
