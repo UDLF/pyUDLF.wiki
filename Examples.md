@@ -1,10 +1,10 @@
 On this page you will be shown a basic step by step how to do it, not being the only way to do it, just one of them, and finally more examples, as follows: 
 
-* [How To](#How_To)
-- [More examples](#More_examples)
+* [How To](#how-to)
+* [More examples](#more-examples)
 
 ----------------------
-## How_To
+## How To
 PyUDLF enables new ways to manage UDLF. But the right sequence of operations would be:
 1) Setting the file paths.
 2) Setting the values for the parameters.
@@ -199,8 +199,10 @@ print(time)
 
 
 ----------------------
-## More_examples
+## More examples
 
-In this part you can find more examples of the most different types, from the most complex to the most basic, such as other ways of running.
+In this part you can find more examples of many different types, from the most complex to the most basic, such as other forms of operation. Just access the link below:
 
-Como fazer? outra pagina com um sumario pros links ou aqui mesmo??
+* [More examples](https://github.com/UDLF/pyUDLF/wiki/More-examples)
+
+The examples listed here are those used to exemplify the pyUDLF functions. If you have done something different, feel free to contribute to the community.
