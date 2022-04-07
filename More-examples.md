@@ -1,1 +1,1 @@
-more examples page
+On this page right below is a short summary of the examples that are listed right after. This page is only meant to contain the examples.
