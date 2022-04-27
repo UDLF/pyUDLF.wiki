@@ -4,16 +4,16 @@ On this page you will be shown a basic step by step how to do it, not being the 
 * [More examples](#more-examples)
 
 ----------------------
-## How To
+# How To
 PyUDLF enables new ways to manage UDLF. But the right sequence of operations would be:
-1) Setting the file paths.
-2) Setting the values for the parameters.
-3) Execution.
-4) Results, if requested at execution.
+1) [Setting the file paths](#)
+2) [Setting the values for the parameters](#)
+3) [Execution](#).
+4) [Results, if requested at execution](#).
 
 But first you need to know how to execute them, just follow the step-by-step instructions below, note that the examples in each part complement each other, and at the end there is an example of a complete execution:
 
-**1) Setting the file paths:**
+### **1) Setting the file paths:**
 
 udlf requires the binary file and the configuration file to run. So in pyUDLF we have the variables "bin_path" and "config_path", available in the [run_calls]() page, they store the complete paths to these mandatory files, however, if the user decides not to define these paths, they have as default value the system user path and on execution pyUDLF will check for them and if it doesn't find them, it will download them in this default path. If the path to the [configuration](https://github.com/UDLF/UDLF/wiki/Configuration) file is set, the values that will be in the parameters of the [inputType](https://github.com/UDLF/pyUDLF/wiki/InputType-Functions) class will be those of this configuration file. So there are two ways to set these paths:
 
@@ -48,7 +48,7 @@ print(config_path)
 # print(udlf.config_path)
 ```
 
-**2) Setting the values for the parameters:**
+### **2) Setting the values for the parameters:**
 
 To change parameter values, the class [inputType](https://github.com/UDLF/pyUDLF/wiki/InputType-Functions) has to be used. Remember, if the path to the config file was supplied, the parameter values of the input class object will be those of the file, otherwise they will have values from a default config. Once an object of this class is instantiated, the parameter modification is done through the functions "get" and "set", all available functions can be found in this [link](https://github.com/UDLF/pyUDLF/wiki/InputType-Functions).
 
@@ -78,7 +78,7 @@ input_data.set_param("PARAM_NONE_L", 1400)  #(TUint): Size of the ranked list (m
 Note that, the paths have been defined for exemplification. But defining the paths of an existing config brings advantages like not having to change, every time you run it, the minimum necessary parameters (class file, list file, ranked list,...). Besides that, it is worth remembering that some parameters only accept string values while others accept integer values.
 
 
-**3) Execution:**
+### **3) Execution:**
 
 After defining the paths and parameters, comes the execution part, where the functions for this can be found on the [run_calls](https://github.com/UDLF/pyUDLF/wiki/run_calls) page. It can be done in two ways, and each one of them can be done requesting or not requesting the return, as follows:
 
@@ -109,7 +109,7 @@ udlf.runWithConfig(my_config_path, get_output = False)
 ```
 Note that in none of the above examples was the return requested. But if it was, an object of class [output](link) would be returned, more details are in part 4 below.
 
-**4) Results:**
+### **4) Results:**
 
 After the whole configuration and execution process, if return was requested, an object of the [outputType](https://github.com/UDLF/pyUDLF/wiki/outputType-functions) class will be returned. This class contains functions to display and/or return the log, return the matrix or the ranked list depending on the execution. Moreover, the **log** is a **dictionary** type variable that contains the execution information, for example the "MAP", the execution time, here follows an example of the "log":
 
