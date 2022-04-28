@@ -6,10 +6,10 @@ On this page you will be shown a basic step by step how to do it, not being the 
 ----------------------
 # How To
 PyUDLF enables new ways to manage UDLF. But the right sequence of operations would be:
-1) [Setting the file paths](#)
-2) [Setting the values for the parameters](#)
-3) [Execution](#).
-4) [Results, if requested at execution](#).
+1) [Setting the file paths](#1-setting-the-file-paths).
+2) [Setting the values for the parameters](#2-setting-the-values-for-the-parameters).
+3) [Execution](#3-execution).
+4) [Results, if requested at execution](#4-results).
 
 But first you need to know how to execute them, just follow the step-by-step instructions below, note that the examples in each part complement each other, and at the end there is an example of a complete execution:
 
