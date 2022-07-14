@@ -52,7 +52,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## setConfigPath
@@ -75,7 +75,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## getBinaryPath
@@ -98,7 +98,7 @@ String value with the bin_path.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## getConfigPath
@@ -121,7 +121,7 @@ String value with the config_path.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## download_url
@@ -170,7 +170,7 @@ Returns an object of an output class.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## run
@@ -195,6 +195,6 @@ Returns an object of an [output](https://github.com/UDLF/pyUDLF/wiki/outputType-
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
