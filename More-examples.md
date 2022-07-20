@@ -1,12 +1,12 @@
 On this page right below is a short summary of the examples that are listed right after. This page is only meant to contain the examples.
 
-* **Execuçoes basicas**
-    * [Item 1](#)
-* **Alterando parametros**
-    * [Item 1](#)
-    * [Item 2](#)
-* **Mais complexo**
-    * [Item 1](#)
+* **Basic examples**
+    * [TO DO](#)
+* **Medium examples**
+    * [TO DO](#)
+    * [TO DO](#)
+* **Complex examples**
+    * [Correlation Graph varying the end threshold](#https://github.com/UDLF/pyUDLF/wiki/More-examples#example-of-one-of-the-ways-to-execute)
 
 ----------------------
 
