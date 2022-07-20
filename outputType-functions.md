@@ -37,7 +37,7 @@ valor de retorno
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_rks
@@ -52,7 +52,7 @@ This function reads the ranked list that is saved in the path defined in the con
 
 **Parameters:**
 
-top_k -> *?*
+top_k -> TO DO
 
 **Return value:**
 
@@ -60,7 +60,7 @@ valor de retorno
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_log
@@ -79,11 +79,11 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+Returns a variable of type dictionary.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## print_log
@@ -102,10 +102,10 @@ This function has no parameter.
 
 **Return value:**
 
-valor de retorno
+This function has no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
