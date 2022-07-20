@@ -88,7 +88,7 @@ After defining the paths and parameters, comes the execution part, where the fun
 from pyUDLF import run_calls as udlf
 from pyUDLF import inputType
 
-# sem retorno
+# NO RETURN
 udlf.setBinaryPath("/home/usr/Desktop/UDLF/UDLF/bin/udlf")
 udlf.setConfigPath("/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini")
 
@@ -101,7 +101,7 @@ udlf.run(input_data, get_output = False)
 ```python
 from pyUDLF import run_calls as udlf
 
-# sem retorno
+# NO RETURN
 udlf.setBinaryPath("/home/usr/Desktop/UDLF/UDLF/bin/udlf")
 my_config_path = "/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini"
 
