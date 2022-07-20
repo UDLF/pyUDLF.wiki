@@ -62,7 +62,7 @@ pyUDLF, through the path provided by the config_path variable ( run_calls ), wil
 
 ----------------------
 ## init_data
-**pensar como escrever!!!!!!!!!!!!!**
+**TO DO**
 
 ----------------------
 ## set_method_name
@@ -88,7 +88,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_output_file_format
@@ -112,7 +112,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_output_matrix_type
@@ -136,7 +136,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_output_rk_format
@@ -160,7 +160,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_output_file_path
@@ -185,7 +185,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_input_matrix_type
@@ -209,7 +209,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_matrix_to_rk_sorting
@@ -233,7 +233,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_input_images_path
@@ -257,7 +257,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_input_rk_format
@@ -282,7 +282,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_input_files
@@ -312,7 +312,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_ranked_lists_size
@@ -335,7 +335,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_dataset_size
@@ -358,7 +358,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_lists_file
@@ -383,7 +383,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_classes_file
@@ -408,7 +408,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## set_param
@@ -433,7 +433,7 @@ There is no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_param
@@ -456,7 +456,7 @@ The return value can be "int" or "string" depending on the desired parameter.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_method_name
@@ -480,7 +480,7 @@ Value of type "string" with the method used.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_classes_file
@@ -503,7 +503,7 @@ Value of type "string" with the file class path.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_lists_file
@@ -526,7 +526,7 @@ Value of type "string" with the list file path.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_dataset_size
@@ -549,7 +549,7 @@ Integer with the number of images in the dataset.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_output_file_format
@@ -572,7 +572,7 @@ string with the output type, which would be the value of the "OUTPUT_FILE_FORMAT
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_output_matrix_type
@@ -595,7 +595,7 @@ string with the outputmatrix  type, which would be the value of the "OUTPUT_MATR
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_output_rk_format
@@ -618,7 +618,7 @@ string with the output rk format , which would be the value of the "OUTPUT_RK_FO
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_output_file_path
@@ -641,7 +641,7 @@ string with the path of the output file(s) , which would be the value of the "OU
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_input_matrix_type
@@ -664,7 +664,7 @@ String with the type of input matrix , which would be the value of the "INPUT_MA
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_input_rk_format
@@ -687,7 +687,7 @@ String with the format of input rk, which would be the value of the "INPUT_RK_FO
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_matrix_to_rk_sorting
@@ -710,7 +710,7 @@ String with the format of sorting method, which would be the value of the "MATRI
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_input_images_path
@@ -734,7 +734,7 @@ String with the path of the directory, which would be the value of the "INPUT_IM
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## get_input_files
@@ -758,7 +758,7 @@ This function has no parameter.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## add_new_parameter
@@ -783,7 +783,7 @@ This function has no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## add_input_files
@@ -809,7 +809,7 @@ It has no return.
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## write_config
@@ -832,7 +832,7 @@ valor de retorno
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## list_parameters_names
@@ -855,7 +855,7 @@ this function has no return
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## list_param_full
@@ -878,7 +878,7 @@ this function has no return
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## list_param
@@ -901,7 +901,7 @@ this function has no return
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## list_param_info
@@ -924,7 +924,7 @@ this function has no return
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
 ## list_method_info
@@ -947,6 +947,6 @@ this function has no return
 
 **Example:**
 
-EXEMPLO
+TO DO
 
 ----------------------
