@@ -157,7 +157,7 @@ from pyUDLF import inputType
 
 # 1) Defining the paths to the binary and configuration file
 udlf.setBinaryPath("/home/usr/Desktop/UDLF/UDLF/bin/udlf")
-udlf.setConfigPath = ("/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini")
+udlf.setConfigPath("/home/usr/Desktop/UDLF/UDLF/bin/minha_config.ini")
 
 # 2) Set functions examples
 files_path = "../Soccer/matrices/distance/acc.txt"
